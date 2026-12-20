@@ -38,9 +38,7 @@ Define Lambda = R1 / (2|W - 2 w0|), where W is the annual frequency and w0 is th
 - Not checked against the Hill/Mathieu equation literature. The scaling may be a known result in another form.
 - Only the growth term R varies in the test. Both terms and phase offsets are available in `seasonal_hopf.py` but not scanned.
 
-## Next
 
-Add a cubic term, track the limit cycle, and scan the seasonal amplitude and phase of both terms.
 
 ## License
 
